@@ -1,6 +1,6 @@
 # The Open Source Audit: Python
 
-**Student Name:** advaitsood095 <br>
+**Student Name:** advaitsood <br>
 **Registration Number:** 24BEY10027 <br>
 **Project Focus:** Python (FOSS Audit)
 
